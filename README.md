@@ -1,12 +1,23 @@
-<div align="center">
-
-# Hi, I'm Omar Ayman Assem 👋
-
-### Software Engineer | Backend Developer
-
-Building scalable software and real-world business solutions.
-
-</div>
+<table>
+  <tr>
+    <td width="70%">
+      <h1>Hi, I'm Omar Ayman Assem 👋</h1>
+      <h3>Software Engineer | Backend Developer</h3>
+      <p>
+        Building scalable software, intelligent systems,
+        and real-world business solutions.
+      </p>
+      <p>
+        🚀 Backend Engineering |
+        🅿️ Parking Management |
+        ⚙️ System Integration
+      </p>
+    </td>
+    <td width="30%">
+      <img src="./profile.jpg" width="200" alt="Omar Ayman Assem"/>
+    </td>
+  </tr>
+</table>
 
 ---
 
