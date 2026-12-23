@@ -14,7 +14,7 @@
       </p>
     </td>
     <td width="30%">
-      <img src="./profile.jpg" width="200" alt="Omar Ayman Assem"/>
+      <img src="./profile.jpg" width="400" alt="Omar Ayman Assem"/>
     </td>
   </tr>
 </table>
